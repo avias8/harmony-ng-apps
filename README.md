@@ -14,7 +14,7 @@ Private staging for Setup and Companion extracted from [avias8/harmony-ng at 4.0
 
 ## Local verification
 
-Use Python 3.11+ and Rust 1.100.0 with the platform build tools. Each Rust project has its own workspace. Cargo fetches the pinned Git sources on the first build.
+Use Python 3.11+ with the cryptography package for the signed-update fixture, and Rust 1.100.0 with the platform build tools. Each Rust project has its own workspace. Cargo fetches the pinned Git sources on the first build.
 
 ```sh
 python3 tests/test_staging.py

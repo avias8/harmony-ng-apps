@@ -59,7 +59,7 @@ Windows stores the files in `%LOCALAPPDATA%\Harmony-NG\Backups\Logitech`.
 On macOS the base is `~/Library/Application Support/Harmony-NG/Backups/Logitech`.
 On either platform Setup uses a separate private folder per Hub. Keep this
 folder and all existing recovery directories outside cloud sync. For a
-computer without Setup, see [standalone settings backup](../../tools/STOCK_BACKUP_NATIVE.md).
+computer without Setup, see [standalone settings backup](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/tools/STOCK_BACKUP_NATIVE.md).
 
 For an offline rehearsal use `--preview` with `HNG_DEMO` set to
 `install-backup-no-tar`, `install-backup-no-find`, `install-backup-trust`,
@@ -70,11 +70,11 @@ end at a simulated confirmation boundary. They never run an installer.
 
 In the Windows account review build, choose **Manage a Hub → Hub access** to
 sign in, manage remembered devices or forget a local account. Read the
-[Hub account and Bitwarden guide](../../docs/WINDOWS_HUB_ACCOUNTS.md) and
-[client integration notes](../../docs/MAC_HUB_ACCOUNT_HANDOFF.md). These additions
+[Hub account and Bitwarden guide](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/docs/WINDOWS_HUB_ACCOUNTS.md) and
+[client integration notes](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/docs/MAC_HUB_ACCOUNT_HANDOFF.md). These additions
 are separate from the published preview.
 
-**Published `0.60.0` Windows, Mac, and Linux Setup builds are unified end-to-end builds** (see the [Desktop Setup Walkthrough](../../docs/DESKTOP_SETUP_GUIDE.md)): they support factory/stock Logitech Hubs over USB (detection, optional stock firmware updates, 2.4 GHz Wi-Fi setup, automatic USB SSH enablement, verified `/cache` & `/data` backup, Linux 6.18 switch, and Harmony-NG deployment), plus upgrades and management for existing Harmony-NG Hubs. CI [owner-setup builds](WINDOWS_RELEASE.md) (`--features owner-setup`) continue to require an existing owner key over SSH.
+**Published `0.60.0` Windows, Mac, and Linux Setup builds are unified end-to-end builds** (see the [Desktop Setup Walkthrough](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/docs/DESKTOP_SETUP_GUIDE.md)): they support factory/stock Logitech Hubs over USB (detection, optional stock firmware updates, 2.4 GHz Wi-Fi setup, automatic USB SSH enablement, verified `/cache` & `/data` backup, Linux 6.18 switch, and Harmony-NG deployment), plus upgrades and management for existing Harmony-NG Hubs. CI [owner-setup builds](WINDOWS_RELEASE.md) (`--features owner-setup`) continue to require an existing owner key over SSH.
 
 **Mac Setup is experimental.** The original upgrade-only Apple Preview
 does not poll USB. [Universal build 12](../../README.md#windows--mac-setup) is the full unified end-to-end build for standard Hubs on Logitech firmware (skins 97 and 106), replacing the earlier owner-only build 11.
@@ -91,7 +91,7 @@ checks the pinned SSH connection and USB identity before offering the backup.
 A mismatch, missing record or rejected key stops setup.
 
 Choose **Show in Finder**, verify both files are present and choose **Stop here**.
-[Build 9 completed a temporary backup on a physical Intel Mac](../../APPLE-INSTALL.md#intel-mac-backup-check).
+[Build 9 completed a temporary backup on a physical Intel Mac](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/APPLE-INSTALL.md#intel-mac-backup-check).
 Repeat this test on each new candidate. Keep your working Hub and touchscreen
 on their current software until tested on a spare.
 
@@ -226,7 +226,7 @@ for the reviewed file and security limits.
 ## Linux
 
 For a Hub already running Harmony-NG, [install Companion on its own](linux/companion/README.md).
-The [Companion workflow](../../.github/workflows/linux-companion.yml) builds and tests both
+The [Companion workflow](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/.github/workflows/linux-companion.yml) builds and tests both
 CPU architectures without downloading the Setup runtime or assembling firmware. Run these
 commands from `app/desktop` on Ubuntu 24.04 with its build dependencies and the user-installed
 Freedesktop Platform 26.08. The last step installs and removes the beta on a disposable test
@@ -248,7 +248,7 @@ the [standalone Companion preview](linux/COMPANION_RELEASE.md) and updates the d
 
 See the [Linux guide](linux/LINUX.md) for downloads, USB checks and the hardware testing limits.
 Both programs support X11 and Wayland. From this directory with the dependencies listed in
-[the Linux build](../../.github/workflows/linux-desktop.yml), try either simulation.
+[the Linux build](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/.github/workflows/linux-desktop.yml), try either simulation.
 
 ```sh
 cargo run --locked --features owner-setup --bin harmony-ng-setup -- --preview
@@ -406,7 +406,7 @@ From this directory, run `cargo run --locked -- --preview` for a simulated Hub a
 connected to Wi-Fi. Check for the amber **Preview · Simulated Hub** label. Use made-up
 credentials. Launching without `--preview` uses real hardware by default.
 
-The manual [Setup downloads workflow](../../.github/workflows/setup-downloads.yml)
+The manual [Setup downloads workflow](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/.github/workflows/setup-downloads.yml)
 tests the shared libraries and Setup, then produces Windows x64 and Apple Silicon ZIPs
 and SHA-256 files as seven-day workflow artifacts. It has read-only repository
 permissions. There is no tag trigger or publishing step. The Windows build is unsigned.

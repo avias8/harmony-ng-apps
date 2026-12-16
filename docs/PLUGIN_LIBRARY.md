@@ -11,7 +11,7 @@ In desktop Setup, **Device plugins** control equipment and **Remote plugins**
 receive button presses. Matter has its own setup step. The PS3 Blu-ray remote
 is paired under **Remotes** once its remote plugin (`ps3-bd-remote`) is installed
 from the plugin catalog and turned on. The Hub firmware ships no plugins. Older
-firmware that advertised a `bundled` copy could restore it offline. See [remote plugin lifecycle](PLUGINS.md#remote-input-plugins).
+firmware that advertised a `bundled` copy could restore it offline. See [remote plugin lifecycle](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/docs/PLUGINS.md#remote-input-plugins).
 
 ## Shared code: `app/plugins` (crate `hng-plugins`)
 

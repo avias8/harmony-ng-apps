@@ -72,7 +72,7 @@ assignments only. PS3 mappings have no touchscreen list.
 
 ## Input plugin contract
 
-Each new [remote input plugin](PLUGINS.md#remote-input-plugins) must supply
+Each new [remote input plugin](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/docs/PLUGINS.md#remote-input-plugins) must supply
 a PNG and an artwork.json with one unique hotspot per event. Use the
 [PS3 example](../plugins/ps3-bd-remote/artwork.json). Coordinates are
 integer button centres measured from the upper left on the declared logical

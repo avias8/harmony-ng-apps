@@ -152,8 +152,8 @@ development profile, nothing created on the Apple developer account. Bundle id
 `com.harmony.hubcontrol.gpui`, so it installs next to the Tauri app.
 
 The iOS bundle is `Harmony-NG.app`. Its blue icon matches the
-[Android companion](../../android-app/icon.png). The [1024 px master](ios/Assets.xcassets/AppIcon.appiconset/Harmony-NG.png)
-uses the RGB channels of the [shared iOS artwork](../shell/icons/ios/AppIcon-512@2x.png)
+[Android companion](../launcher/128x128@2x.png). The [1024 px master](ios/Assets.xcassets/AppIcon.appiconset/Harmony-NG.png)
+uses the RGB channels of the [shared iOS artwork](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/app/shell/icons/ios/AppIcon-512@2x.png)
 with no alpha channel. The Hub picker and sign-in bar use the small version of the same artwork.
 The build compiles the catalog with Xcode's `actool`, merges the iPhone and iPad icon metadata
 and includes the project [license](../../LICENSE) before signing.

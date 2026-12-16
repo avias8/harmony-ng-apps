@@ -1,6 +1,6 @@
 # Releasing Linux Companion
 
-The [Linux Companion workflow](../../../.github/workflows/linux-companion.yml) publishes
+The [Linux Companion workflow](https://github.com/avias8/harmony-ng/blob/b2e154a5d29851c2dcfea27792486ff3d176d88d/.github/workflows/linux-companion.yml) publishes
 the standalone controller for Intel/AMD and ARM64. The combined Linux Setup download,
 Hub firmware, device updates and store accounts have separate release processes.
 
