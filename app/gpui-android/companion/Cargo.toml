@@ -18,8 +18,8 @@ hng-android-platform.workspace = true
 gpui.workspace = true
 ureq.workspace = true
 hng-input-editor = { path = "../../input-editor" }
-hng-remotes = { git = "https://github.com/avias8/harmony-ng", rev = "b2e154a5d29851c2dcfea27792486ff3d176d88d" }
-hng-plugins = { git = "https://github.com/avias8/harmony-ng", rev = "b2e154a5d29851c2dcfea27792486ff3d176d88d" }
+hng-remotes = { git = "https://github.com/avias8/harmony-ng", rev = "a12547780ac82c637f89ab183489f28a04a080e5" }
+hng-plugins = { git = "https://github.com/avias8/harmony-ng", rev = "a12547780ac82c637f89ab183489f28a04a080e5" }
 hng-desktop.workspace = true
 hng-core.workspace = true
 anyhow = "1"

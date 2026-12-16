@@ -606,10 +606,7 @@ fn sample(key: &str) -> Option<Value> {
             json!({"id":key,"version":"1.1.0","name":"Apple TV","enabled":true,"running":true,"manifest":apple,"device_definition":apple["device_definition"]})
         }
         p::PS3_BD_REMOTE_ID => {
-            let m: Value = serde_json::from_str(include_str!(
-                "../../../../plugins/ps3-bd-remote/manifest.json"
-            ))
-            .ok()?;
+            let m = r::input::sample_ps3();
             json!({"id":key,"version":m["version"],"name":"PS3 Blu-ray remote","enabled":true,"running":true,"manifest":m})
         }
         "roku-ecp" => {

@@ -29,7 +29,7 @@ python3 app/desktop/scripts/test_windows_release.py
 ## Project boundary
 
 - Cargo consumes the fork's existing device library, account, plugin and remote crates at a single immutable Git revision. No separate implementation of firmware operations was added. The WebUI, Tauri, firmware, command line and unrelated integrations remain in their existing repositories.
-- [Core provenance](support/core/source.json) records the pinned source and Git blob IDs for small compile-time inputs, public verification keys and test fixtures. The PS3 files are metadata for the input editor. The core version is distinct from the desktop and Android runtime versions. Keep their independent checks in place.
+- [Core provenance](support/core/source.json) records the pinned source and Git blob IDs for small compile-time inputs, public verification keys and test fixtures. The PS3 remote's buttons and layout come from its plugin on the Hub. The core version is distinct from the desktop and Android runtime versions. Keep their independent checks in place.
 - App launcher icons now live in `app/launcher`. The Watch icon is stored as an ordinary PNG so Windows clones do not require symlink privileges. The staging tests compare it with the iOS source icon.
 - To change the shared revision, update all affected manifests and lockfiles together, review snapshot inputs and refresh their recorded blob IDs from the same source. Run the checks again from a fresh clone. Preserve upstream license notices and review artwork provenance before public redistribution.
 

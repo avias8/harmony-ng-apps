@@ -32,7 +32,7 @@ sha2 = "0.10"
 gpui = "0.3"
 gpui_platform = "0.3"
 unicode-segmentation = "1.14"
-hng-core = { git = "https://github.com/avias8/harmony-ng", rev = "b2e154a5d29851c2dcfea27792486ff3d176d88d", features = ["stock-export-preview"] }
+hng-core = { git = "https://github.com/avias8/harmony-ng", rev = "a12547780ac82c637f89ab183489f28a04a080e5", features = ["stock-export-preview"] }
 # the simulated Hub's status objects (already in the build through hng-core)
 serde_json = "1"
 zeroize = "1"
@@ -43,7 +43,6 @@ tungstenite = { version = "0.30", features = ["rustls-tls-webpki-roots"], option
 
 [build-dependencies]
 sha2 = "0.10"
-serde_json = "1"
 
 [dev-dependencies]
 tempfile = "3"

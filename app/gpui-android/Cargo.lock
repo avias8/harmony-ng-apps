@@ -2392,7 +2392,7 @@ dependencies = [
 [[package]]
 name = "hng-core"
 version = "0.1.0"
-source = "git+https://github.com/avias8/harmony-ng?rev=b2e154a5d29851c2dcfea27792486ff3d176d88d#b2e154a5d29851c2dcfea27792486ff3d176d88d"
+source = "git+https://github.com/avias8/harmony-ng?rev=a12547780ac82c637f89ab183489f28a04a080e5#a12547780ac82c637f89ab183489f28a04a080e5"
 dependencies = [
  "base64 0.22.1",
  "core-foundation",
@@ -2455,7 +2455,7 @@ dependencies = [
 [[package]]
 name = "hng-hub-account"
 version = "0.1.0"
-source = "git+https://github.com/avias8/harmony-ng?rev=b2e154a5d29851c2dcfea27792486ff3d176d88d#b2e154a5d29851c2dcfea27792486ff3d176d88d"
+source = "git+https://github.com/avias8/harmony-ng?rev=a12547780ac82c637f89ab183489f28a04a080e5#a12547780ac82c637f89ab183489f28a04a080e5"
 dependencies = [
  "serde",
  "serde_json",
@@ -2479,7 +2479,7 @@ dependencies = [
 [[package]]
 name = "hng-plugins"
 version = "0.1.0"
-source = "git+https://github.com/avias8/harmony-ng?rev=b2e154a5d29851c2dcfea27792486ff3d176d88d#b2e154a5d29851c2dcfea27792486ff3d176d88d"
+source = "git+https://github.com/avias8/harmony-ng?rev=a12547780ac82c637f89ab183489f28a04a080e5#a12547780ac82c637f89ab183489f28a04a080e5"
 dependencies = [
  "qrcodegen",
  "serde",
@@ -2510,7 +2510,7 @@ dependencies = [
 [[package]]
 name = "hng-remotes"
 version = "0.1.0"
-source = "git+https://github.com/avias8/harmony-ng?rev=b2e154a5d29851c2dcfea27792486ff3d176d88d#b2e154a5d29851c2dcfea27792486ff3d176d88d"
+source = "git+https://github.com/avias8/harmony-ng?rev=a12547780ac82c637f89ab183489f28a04a080e5#a12547780ac82c637f89ab183489f28a04a080e5"
 dependencies = [
  "serde_json",
 ]

@@ -1,14 +1,12 @@
 {
   "repository": "https://github.com/avias8/harmony-ng",
-  "revision": "b2e154a5d29851c2dcfea27792486ff3d176d88d",
+  "revision": "a12547780ac82c637f89ab183489f28a04a080e5",
   "ios_manifest_revision": "d05e9c01cf10aecca657d1f24f21008b229a5209",
   "gpui_ios_revision": "88a071dbf3f873756ba2721d8dc150812f804d52",
   "snapshot_blobs": {
     "support/core/VERSION": "43beb4001b88d2f91a2050a358235e474c1f8469",
     "support/core/ota_keys.h": "92524d6b2a77ccd04e521abee665e4322a55c018",
     "app/hub-account/src/ram/capacity.rs": "c0f746ed2dcc0601bbf98aebf6f807df4136e8f7",
-    "plugins/ps3-bd-remote/artwork.json": "addd2e31220ad2424678b469763b7acbb3ab1bbc",
-    "plugins/ps3-bd-remote/manifest.json": "faae2d725171f68113063a16025105d5731789c1",
     "tests/fixtures/activity-reconnect.json": "2c73d906a69d20170678a4dea6aaeabcee943ccc",
     "tests/fixtures/hub_ram.json": "35eac32da543b922865738ed66bed6b9eaef6d92"
   }

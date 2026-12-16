@@ -6,7 +6,7 @@ resolver = "3"
 [workspace.dependencies]
 gpui = { git = "https://github.com/theoparis/gpui", rev = "33c30724f18ecf88e0a6543887b826f44a687d7d", default-features = false }
 hng-android-platform = { path = "platform" }
-hng-core = { git = "https://github.com/avias8/harmony-ng", rev = "b2e154a5d29851c2dcfea27792486ff3d176d88d", features = ["stock-export-preview", "remote-update-only"] }
+hng-core = { git = "https://github.com/avias8/harmony-ng", rev = "a12547780ac82c637f89ab183489f28a04a080e5", features = ["stock-export-preview", "remote-update-only"] }
 hng-desktop = { path = "desktop" }
 ureq = { version = "3.6", default-features = false, features = ["json", "rustls-no-provider", "rustls-webpki-roots"] }
 
@@ -28,7 +28,7 @@ suite = ["dep:hng-android-platform", "dep:hng-setup", "dep:hng-companion"]
 companion-only = ["dep:hng-android-platform", "dep:hng-companion", "hng-companion/companion-only"]
 
 [dependencies]
-hng-plugins = { git = "https://github.com/avias8/harmony-ng", rev = "b2e154a5d29851c2dcfea27792486ff3d176d88d" }
+hng-plugins = { git = "https://github.com/avias8/harmony-ng", rev = "a12547780ac82c637f89ab183489f28a04a080e5" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 ureq = { version = "3", default-features = false }
@@ -42,7 +42,7 @@ gpui_platform = { git = "https://github.com/theoparis/gpui", rev = "33c30724f18e
 gpui_platform_android = { git = "https://github.com/theoparis/gpui", rev = "33c30724f18ecf88e0a6543887b826f44a687d7d", default-features = false }
 
 [target.'cfg(not(target_os = "android"))'.dev-dependencies]
-hng-remotes = { git = "https://github.com/avias8/harmony-ng", rev = "b2e154a5d29851c2dcfea27792486ff3d176d88d" }
+hng-remotes = { git = "https://github.com/avias8/harmony-ng", rev = "a12547780ac82c637f89ab183489f28a04a080e5" }
 hng-input-editor = { path = "../input-editor" }
 log = "0.4"
 async-channel = "2"
